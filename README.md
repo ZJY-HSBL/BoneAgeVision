@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/branding/logo.png" alt="BoneAgeVision logo" width="230">
+</p>
+
 # BoneAgeVision
 
 Deep-learning bone age assessment with YOLOv5 localization, ResNet stage classification, and RUS-CHN scoring.  
