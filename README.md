@@ -7,7 +7,7 @@ Deep-learning bone age assessment with YOLOv5 localization, ResNet stage classif
 > 本项目仅用于科研、教学与工程演示，不构成医疗诊断或临床决策依据。
 
 
-## Interface Preview / 界面预览
+## Interface mockups / 界面原型
 
 The interface illustrations below correspond to the v0.3.0 desktop layout. The values and annotated hand in the second image are **illustrative demo data, not outputs from a trained model**.
 
@@ -25,7 +25,7 @@ The interface illustrations below correspond to the v0.3.0 desktop layout. The v
 
 ### Overview
 
-BoneAgeVision is a desktop application for hand X-ray bone-age assessment. It combines a custom YOLOv5 detector, bone-specific ResNet classifiers, and the RUS-CHN scoring method to produce skeletal maturity stages, a total score, an estimated bone age, and an annotated result image.
+BoneAgeVision locates bones in hand X-rays with YOLOv5, classifies their maturity stages with ResNet, and converts RUS-CHN scores into an estimated bone age. The desktop application displays the annotated image and individual scores.
 
 ### Pipeline
 
