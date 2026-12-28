@@ -4,8 +4,8 @@
 
 # BoneAgeVision
 
-Deep-learning bone age assessment with YOLOv5 localization, ResNet stage classification, and RUS-CHN scoring.  
-基于 YOLOv5 骨骼定位、ResNet 骨骺分级与 RUS-CHN 计分的深度学习骨龄评估系统。
+A research prototype for hand X-ray analysis using YOLOv5 bone localization, ResNet maturity-stage classification and RUS-CHN scoring.  
+手部 X 线影像骨龄分析原型，采用 YOLOv5 骨骼定位、ResNet 骨骺分级和 RUS-CHN 计分。
 
 > For research, teaching, and engineering demonstration only. It is not a clinical diagnostic device.  
 > 本项目仅用于科研、教学与工程演示，不构成医疗诊断或临床决策依据。
